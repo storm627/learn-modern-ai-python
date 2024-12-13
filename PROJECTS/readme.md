@@ -1,41 +1,49 @@
-## Setup Instructions
+## Python Project Instructions
 
-## Starter Template
+## Google Colab
 
-This will be used by students to complete all session_assignments and coding Challenges
+Google Colab will be used by students to complete all assignments and projects
 
-## Self Coding Challenges
+https://colab.research.google.com/
 
-Extra python projects to Master your skillset. Optional for regular classes and must be practiced by all students
+We will use the Colab code generation capabilities and also it's ability to explain code.
 
-## Session Assignments
+## Online Class Projects
 
-Essential Projects to be discussed/completed in Classes Online/Onsite.
+Essential Projects to be discussed/completed in Online Classes. Check directory: 
 
-## Template Setup Guide
+online_class_projects
 
-### PreRequisite:
-1. Installed Docker
-2. Add DevContianer Extension to VS Code
-3. Knows the purpose of `docker compose up --build -d` and `docker compose down` commands
+## Homework Projects
 
-## Setup
+Homework python projects to Master your skillset. Must be practiced by all students in homework. Check directory: 
 
-1. Clone the repp and open folder `cnai_python_starter_template` or it's code in VS code
+homework_projets
 
-2. Ensure that in VS code terminal if you type `dir` or `ls` the output is:
+## Projects to be Submitted by Students
 
-```bash
-mjs@Muhammads-MacBook-Pro-3 cnai_python_starter_template % ls
-Dockerfile      compose.yml     main.py
-```
+AI-101 students will submit the projects in the following form:
 
-3. Start Template
+https://forms.gle/VPw9wnmt1j8e7bnb6
 
-In Terminal run `docker compose up --build -d`
+Project Checking: Your Instructors will check your project on the due date in onsite class. The due date will be selected by the onsite class instructors. **You will be removed from the class until you successfully complete your project and submit it.**
 
-4. Open the Container in VSCode - now using the DevContainer Remote Explorer open the Container in VS Code
+You are required to complete and submit the following projects:
 
-5. Do all your coding challenges - make python files and run them in vs code.
+[Project 1: Mad libs Python Project](https://www.freecodecamp.org/news/python-projects-for-beginners/#heading-mad-libs-python-project)
 
-6. After practice close dev container and in terminal run `docker compose down`
+[Project 2: Guess the Number Game Python Project (computer)](https://www.freecodecamp.org/news/python-projects-for-beginners/#heading-guess-the-number-game-python-project-computer)
+
+[Project 3: Guess the Number Game Python Project (user)](https://www.freecodecamp.org/news/python-projects-for-beginners/#heading-guess-the-number-game-python-project-user)
+
+[Project 4: Rock, paper, scissors Python Project](https://www.freecodecamp.org/news/python-projects-for-beginners/#heading-rock-paper-scissors-python-project)
+
+[Project 5: Hangman Python Project](https://www.freecodecamp.org/news/python-projects-for-beginners/#heading-hangman-python-project)
+
+[Project 6: Countdown Timer Python Project](https://www.freecodecamp.org/news/python-projects-for-beginners/#heading-countdown-timer-python-project)
+
+[Project 7: Password Generator Python Project](https://www.freecodecamp.org/news/python-projects-for-beginners/#heading-password-generator-python-project)
+
+[Project 8: Create a Python Streamlit BMI Calculator Web App in Just 6 Minutes](https://www.youtube.com/watch?v=Z4uhilpTe9k&list=PLTsu3dft3CWhBViLMhL0Aqb75rkSz_CL-&index=13)
+
+[Project 9: Build a Python Website in 15 Minutes With Streamlit](https://www.youtube.com/watch?v=2siBrMsqF44)
